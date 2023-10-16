@@ -21,7 +21,7 @@ Generally the rule of thumb regarding privileged intents is that if there's no o
 
 If you require more in-depth information about intents, you can use the following two resources:
 
-Discord Developer portal: https://discordjs.guide/popular-topics/intents.html#privileged-intents
+Discord Developer portal: https://discord.com/developers/docs/topics/gateway#gateway-intents
 
 
 DiscordJS Guide: https://discordjs.guide/popular-topics/intents.html#gateway-intents

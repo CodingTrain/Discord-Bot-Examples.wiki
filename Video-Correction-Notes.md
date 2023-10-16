@@ -63,3 +63,5 @@ export default answer // only one thing can be exported as default
 // index.js
 import library from "library.js" // name of import can be anything, usually name of library/file
 ```
+
+Technical detail: `export` expects a declaration (const, function, etc) which must have a name (so that it can be imported with that name), whereas `export default` expects a JS expression - any value, to be exported. This means you cannot do something like `export default const answer = 42`.

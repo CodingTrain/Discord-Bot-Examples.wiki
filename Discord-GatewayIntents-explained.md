@@ -23,4 +23,5 @@ If you require more in-depth information about intents, you can use the followin
 
 Discord Developer portal: https://discordjs.guide/popular-topics/intents.html#privileged-intents
 
+
 DiscordJS Guide: https://discordjs.guide/popular-topics/intents.html#gateway-intents

@@ -20,5 +20,7 @@ Some intents are privileged. This means you explicitly have to enable them in yo
 Generally the rule of thumb regarding privileged intents is that if there's no other option to do something you want, you can use the intent. This is especially true for the MessageContent intent as Discord restricted it's access behind a pretty big verification process.
 
 If you require more in-depth information about intents, you can use the following two resources:
+
 Discord Developer portal: https://discordjs.guide/popular-topics/intents.html#privileged-intents
+
 DiscordJS Guide: https://discordjs.guide/popular-topics/intents.html#gateway-intents

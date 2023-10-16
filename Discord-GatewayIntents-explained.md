@@ -18,3 +18,7 @@ In any case, only enable intents you strictly need. Don't request intents you do
 Some intents are privileged. This means you explicitly have to enable them in your developer portal before you can request them. If you require access to a privileged intent and your Discord bot ends up needing to get verified. You need explicit approval from Discord to actually use those intents. You cannot just enable them and receive the events associated to the intent when you don't need it for your Discord bot to function.
 
 Generally the rule of thumb regarding privileged intents is that if there's no other option to do something you want, you can use the intent. This is especially true for the MessageContent intent as Discord restricted it's access behind a pretty big verification process.
+
+If you require more in-depth information about intents, you can use the following two resources:
+Discord Developer portal: https://discordjs.guide/popular-topics/intents.html#privileged-intents
+DiscordJS Guide: https://discordjs.guide/popular-topics/intents.html#gateway-intents

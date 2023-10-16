@@ -19,6 +19,9 @@ Some intents are privileged. This means you explicitly have to enable them in yo
 
 Generally the rule of thumb regarding privileged intents is that if there's no other option to do something you want, you can use the intent. This is especially true for the MessageContent intent as Discord restricted it's access behind a pretty big verification process.
 
+### Why bitshifting in the first place? That's super complicated!
+Bitshifting in this case is great for both performance and storage. You're only storing a single numerical value in your database while it corresponds to multiple boolean values. Bits are essentially just 0's and 1's which end up being true or false. Your processor is actually made to do these kind of bitshifting operations. So calculating these numbers is a SUPER fast process. This allows discord to use this at scale without any performance issues!
+
 If you require more in-depth information about intents, you can use the following two resources:
 
 Discord Developer portal: https://discord.com/developers/docs/topics/gateway#gateway-intents

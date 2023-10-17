@@ -21,7 +21,7 @@ Say we look at the intent number `1537`. If we look at this number in binary usi
 
 If you want to know more about binary -> decimal conversions, see [this coding challenge](https://www.youtube.com/watch?v=meGcdIoTYgw)
 
-If you want to know more about bitshifting, [have a look at this coding challenge!](https://www.youtube.com/watch?v=oCBlwsY8sR4) about bitshifting!
+If you want to know more about bitshifting, [have a look at this coding challenge](https://www.youtube.com/watch?v=oCBlwsY8sR4) about bitshifting!
 
 ## Privileged intents
 

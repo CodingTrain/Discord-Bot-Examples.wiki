@@ -19,7 +19,8 @@ The actual intents that are enabled are decided by looking at the number in bina
 
 Say we look at the intent number `1537`. If we look at this number in binary using 2 bytes, we get the following: `0000000011000000001`. Looking at the image earlier of the list of intents, we see that the GUILDS intent is in the 0th place (a 1 shifted to the left 0 times or 1 << 0). If we look at the number in the 0th place in our binary number (which is counted from right to left), we see that it's a 1! This means we are requesting the Guilds intent! We can also see that there is a 1 in the 9th and 10th place in our binary representation. If we look on the image above, we see that 1 << 9 corresponds to the GUILD_MESSAGES intent and  1 << 10 is the GUILD_MESSAGE_REACTIONS intent! So the documentation shows us at what position the intent bit is and we just have to set that to 0 or to enable or disable the intent. Neat stuff! This is also why the Discord.JS library calls them GatewayIntent**Bits** because all it is is just modifying a bit in the number to 1 or 0!
 
-If you want to know more about bitshifting, there's a coding challenge video that you can find [here](https://www.youtube.com/watch?v=oCBlwsY8sR4) about bitshifting!
+If you want tok now more about binary -> decimal conversions, see [this coding challenge](https://www.youtube.com/watch?v=meGcdIoTYgw)
+If you want to know more about bitshifting, [have a look at this coding challenge!](https://www.youtube.com/watch?v=oCBlwsY8sR4) about bitshifting!
 
 ## Privileged intents
 

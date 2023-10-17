@@ -9,6 +9,15 @@ Welcome to the Discord-Bot-Examples wiki!
 * At 2:16 the contrast on the little popup is just very odd (and makes it a little unclear). I assume this is a result of that visual glitching. In general the resolution of the computer footage seems to be way lower compared to the camera. I personally don't really find it an issue it's still manageable but it is a bit odd compared to the other videos 😂
 * You might want to explain what the bot permissions does on the developer portal. When a discord bot joins a Discord server, a role is automatically created for that bot that is equivalent to the name of the bot which cannot be modified by anyone. The permissions that are applied to that role will be the equivalent of the permissions you chose on the developer portal.
 
+## Episode 3 (Starting out with discord.js)
+- If you want to actually show the connection steps the discord client does, you can make it log out all the debug events in the console. Using something like `client.on('debug', console.log)`. See my attached image for what that would look like.
+- To quickly write console.log, you can just type clg in visual studio code and type enter, it will automatically write console.log and put your mouse in between the ().
+- I'd definitely recommend explaining the whole GatewayIntentbits part in more depth as it's such a misunderstood topic! If you need further explanation on how it all works, why it's called that way, etc. Let me know! I'll gladly explain it in detail 😉
+- You used a string for interactionCreate instead of the Events enum (and this actually backfired later in the video as you misspelled it 😂!). This was addressed in the final example on the repository so I assume you'll copy that one instead in the future
+
+![screenshot of debug output from discord.js](https://github.com/Programming-from-A-to-Z/Discord-Bot-Examples/assets/59444569/3f2ea95c-34f0-4795-b988-ad8410cc3109)
+
+
 ## Ep 3 - About import and export syntax in ES Modules
 
 (dipamsen)

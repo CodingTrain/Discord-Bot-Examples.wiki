@@ -1,9 +1,9 @@
 ## 🚂 Outline
 
-- [Introduction](#introduction)
-- [Terminal Basics](#terminal-basics)
-- [Shell (ZSH) and Oh My Zsh](#shell-zsh-and-oh-my-zsh)
-- [Installing Node.js using NVM](#installing-nodejs-using-nvm)
+- [Introduction](#-introduction)
+- [Terminal Basics](#-terminal-basics)
+- [Shell (ZSH) and Oh My Zsh](#-shell-zsh-and-oh-my-zsh)
+- [Installing Node.js using NVM](#-installing-nodejs-using-nvm)
 - [Code Editor: Visual Studio Code](#-using-a-code-editor-visual-studio-code)
 
 ## 🚀 Introduction
@@ -15,7 +15,7 @@
 ## 💻 Terminal Basics
 
 - 🍎 **Mac Users:** Use terminal found under Applications > Utilities or download [iTerm](https://iterm2.com/).
-- 🪟 **Windows Users:** You might use the start command or PowerShell.
+- 🪟 **Windows Users:** You might use the Command Prompt or PowerShell.
 - [Read about Unix on Wikipedia](https://en.wikipedia.org/wiki/Unix)
 - Unix Commands Covered
   - `echo`: Print text to the terminal.
@@ -28,6 +28,7 @@
 - [Z Shell](https://zsh.sourceforge.io/)
 - [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) for more details and installation instructions.
 - [curl](https://curl.se/)
+- 🪟 **Windows Users:** You can look into something like [starship.rs](https://starship.rs/) for terminal customization.
 
 ## 📦 Installing Node.js using NVM
 
@@ -35,6 +36,8 @@ You can install node.js through the node website or using NVM (Node Version Mana
 
 - [Node.js official website](https://nodejs.org/)
 - [NVM GitHub repository](https://github.com/nvm-sh/nvm)
+- 🪟 **Windows Users:** [NVM for windows GitHub repository](https://github.com/coreybutler/nvm-windows)
+
 
 ```sh
 source ~/.zshrc

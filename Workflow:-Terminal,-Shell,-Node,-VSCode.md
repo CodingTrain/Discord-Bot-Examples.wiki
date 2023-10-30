@@ -1,4 +1,4 @@
-## 🚂 Sections Covered
+## 🚂 Outline
 
 - [Introduction](#introduction)
 - [Terminal Basics](#terminal-basics)

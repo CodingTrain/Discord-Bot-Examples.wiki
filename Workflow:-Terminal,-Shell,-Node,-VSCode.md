@@ -16,12 +16,8 @@
 
 - 🍎 **Mac Users:** Use terminal found under Applications > Utilities or download [iTerm](https://iterm2.com/).
 - 🪟 **Windows Users:** You might use the start command or PowerShell.
-
-### Unix
-
 - [Read about Unix on Wikipedia](https://en.wikipedia.org/wiki/Unix)
-
-- Commands
+- Unix Commands Covered
   - `echo`: Print text to the terminal.
   - `pwd`: Print working directory.
   - `cd`: Change directory.

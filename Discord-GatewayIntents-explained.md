@@ -4,7 +4,7 @@ Gateway Intents are probably one of the most misunderstood concepts of Discord b
 
 Intents decide which events your Discord client will receive. They were created by Discord to limit the amount of events it should send to clients. Sending all events would cause a lot of data to be sent to a client that it might not need in the first place. With intents, developers can decide what they need and request the necessary intents accordingly.
 
-You can find a list of the intent names and what events they receive [here](https://discord.com/developers/docs/topics/gateway#list-of-intents)(https://discord.com/developers/docs/topics/gateway#list-of-intents). Below is a quick example on how you should read that.
+You can find a list of the intent names and what events they receive [here](https://discord.com/developers/docs/topics/gateway#list-of-intents). Below is a quick example on how you should read that.
 
 ![image](https://github.com/Programming-from-A-to-Z/Discord-Bot-Examples/assets/58982133/1960b0c0-eb2e-4366-9097-c86e16fac54b)
 If we look at the above image, the first intent is called Guilds. When you request that intent, you are telling the Discord api that you want to receive all events that are associated with that intent. In this case, that would mean you are getting all the events related to guilds (discord servers).

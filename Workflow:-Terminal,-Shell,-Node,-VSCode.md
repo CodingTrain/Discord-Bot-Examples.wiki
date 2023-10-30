@@ -15,7 +15,7 @@
 ## 💻 Terminal Basics
 
 - 🍎 **Mac Users:** Use terminal found under Applications > Utilities or download [iTerm](https://iterm2.com/).
-- 🪟 **Windows Users:** You might use the Command Prompt or PowerShell.
+- 🪟 **Windows Users:** You can use the Command Prompt or PowerShell.
 - [Read about Unix on Wikipedia](https://en.wikipedia.org/wiki/Unix)
 - Unix Commands Covered
   - `echo`: Print text to the terminal.

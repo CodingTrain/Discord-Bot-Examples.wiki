@@ -14,8 +14,8 @@
 
 ## 💻 Terminal Basics
 
-- **Mac Users:** Use terminal found under Applications > Utilities or download [iTerm](https://iterm2.com/).
-- **Windows Users:** You might use the start command or PowerShell.
+- 🍎 **Mac Users:** Use terminal found under Applications > Utilities or download [iTerm](https://iterm2.com/).
+- 🪟 **Windows Users:** You might use the start command or PowerShell.
 
 ### Unix
 

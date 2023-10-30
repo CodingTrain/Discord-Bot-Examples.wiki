@@ -40,12 +40,11 @@ You can install node.js through the node website or using NVM (Node Version Mana
 source ~/.zshrc
 ```
 
-### NVM Commands Covered:
-
-- `nvm install <version>`: Install a specific version of Node.
-- `nvm use <version>`: Switch to a specific version of Node.
-- `nvm list`: List installed Node versions.
-- `nvm alias default <version>`: Set the default version of Node.
+- NVM Commands covered
+  - `nvm install <version>`: Install a specific version of Node.
+  - `nvm use <version>`: Switch to a specific version of Node.
+  - `nvm list`: List installed Node versions.
+  - `nvm alias default <version>`: Set the default version of Node.
 
 ### Confirm node.js version
 

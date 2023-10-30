@@ -4,6 +4,7 @@
 - [Terminal Basics](#terminal-basics)
 - [Shell (ZSH) and Oh My Zsh](#shell-zsh-and-oh-my-zsh)
 - [Installing Node.js using NVM](#installing-nodejs-using-nvm)
+- [Code Editor: Visual Studio Code](#-using-a-code-editor-visual-studio-code)
 
 ## 🚀 Introduction
 

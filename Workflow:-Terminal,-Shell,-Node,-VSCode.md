@@ -45,8 +45,7 @@ source ~/.zshrc
   - `nvm use <version>`: Switch to a specific version of Node.
   - `nvm list`: List installed Node versions.
   - `nvm alias default <version>`: Set the default version of Node.
-
-### Confirm node.js version
+- Confirm node.js version
 
 ```sh
 node --version
@@ -55,10 +54,7 @@ node --version
 ## 📝 Using a Code Editor: Visual Studio Code
 
 - [Visual Studio Code website](https://code.visualstudio.com/)
-
-### Extensions
-
-- [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+- [Prettier Extension](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
 ### Settings
 

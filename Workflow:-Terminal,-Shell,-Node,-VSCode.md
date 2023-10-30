@@ -19,9 +19,9 @@
 - [Read about Unix on Wikipedia](https://en.wikipedia.org/wiki/Unix)
 - Unix Commands Covered
   - `echo`: Print text to the terminal.
-  - `pwd`: Print working directory.
   - `cd`: Change directory.
-  - `ls`: List the contents of a directory.
+  - `pwd`: Print working directory. (🪟 just `cd` without arguments)
+  - `ls`: List the contents of a directory. (🪟 `dir`)
 
 ## 🐚 Shell (ZSH) and Oh My Zsh
 
